@@ -1,5 +1,9 @@
 ## Unity
-
+* Prefabs
+   * GameObjects
+   * UI
+* Scenes
+   * Test (Scenes that only one person is working in at any time. Name: [user]_[activity].unity)
 * Art
    * Textures
    * Materials
@@ -14,6 +18,8 @@
 * Utility (code that is stand-alone from the game only!)
 * Editor
 * Game
+   * GameObjects
+      * World
    * UI
       * HUD (In-game canvas controllers)
       * Menus (Outside of game menu controllers)
