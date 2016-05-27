@@ -19,7 +19,7 @@
 * Editor
 * Game
    * GameObjects
-      * World
+      * World (Statistche environment objecten en entities, spawners)
    * UI
       * HUD (In-game canvas controllers)
       * Menus (Outside of game menu controllers)
